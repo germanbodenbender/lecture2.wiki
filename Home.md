@@ -1,1 +1,1 @@
-Welcome to the lecture2 wiki!
+https://germanbodenbender.github.io/lecture2/
